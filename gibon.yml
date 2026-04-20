@@ -1,0 +1,26 @@
+# Commands used by the gibon autonomous coding agent to validate work.
+#
+# NOTE: This repository (jeremyroberts0/angular-phonecat) is currently EMPTY —
+# it contains no commits or source code. The name suggests it is intended to
+# host the classic AngularJS "phonecat" tutorial app, but no code has been
+# pushed yet.
+#
+# Because there is nothing to install, generate, lint, test, or build, the
+# setup/test lists below are intentionally minimal no-ops. Once real source
+# code (e.g. package.json, karma.conf.js, an `app/` directory) lands in this
+# repo, update this file with the appropriate commands. Typical expected
+# commands for an angular-phonecat-style project would be:
+#
+#   setup:
+#     - npm ci                # install Node dependencies
+#     - npm run postinstall   # (if present) bower install / webdriver-manager
+#   test:
+#     - npm test              # Karma/Jasmine unit tests
+#     - npm run protractor    # (optional) end-to-end tests
+#     - npm run lint          # (if configured)
+#
+# Until then, the agent only verifies the working tree is reachable.
+setup:
+  - 'true  # no-op: repository is empty, nothing to install'
+test:
+  - 'true  # no-op: repository is empty, nothing to test or build'
